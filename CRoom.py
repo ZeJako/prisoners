@@ -1,4 +1,7 @@
 import random
+import logging
+
+logger = logging.getLogger(__name__)
 
 from CBox import CBox
 
@@ -23,7 +26,7 @@ class CRoom:
             return aBox.bOpened
         taOpenBoxes = list(filter(fnIsOpen, self._taBoxes))
         iNbOpenedBoxes = len(taOpenBoxes)
-        # print(f'  {iNbOpenedBoxes} open boxes')
+        logger.debug(f'  {iNbOpenedBoxes} open boxes')
         return iNbOpenedBoxes
 
     @property
@@ -40,10 +43,10 @@ class CRoom:
     def fnOpenBox(self, p_iNoBox:int) -> int:
         if not self.canOpen:
             raise Exception('Can not open box')
-        # print(f"  Opening box #{p_iNoBox}")
+        logger.debug(f"  Opening box #{p_iNoBox}")
         self._taBoxes[p_iNoBox - 1].fnOpen()
         iContent=self._taBoxes[p_iNoBox - 1].iContent
-        # print(f'  Box #{p_iNoBox}: {iContent}')
+        logger.debug(f'  Box #{p_iNoBox}: {iContent}')
         return iContent
 
     def fnCloseBoxes(self) -> None:

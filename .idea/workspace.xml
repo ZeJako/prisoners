@@ -6,8 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="54639e25-e10c-48a1-8946-e8361330e38c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CEscape.py" beforeDir="false" afterPath="$PROJECT_DIR$/CEscape.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CPrisoner.py" beforeDir="false" afterPath="$PROJECT_DIR$/CPrisoner.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CRoom.py" beforeDir="false" afterPath="$PROJECT_DIR$/CRoom.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Prisoners.py" beforeDir="false" afterPath="$PROJECT_DIR$/Prisoners.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,7 +73,7 @@
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/CPrisoner.py</url>
-          <line>34</line>
+          <line>36</line>
           <option name="timeStamp" value="7" />
         </line-breakpoint>
       </breakpoints>
